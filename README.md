@@ -24,7 +24,7 @@
 
    _Go to the GitHub Releases page → download SwiftFox.zip (not Source code)._
 
-   _Extract it → choose Zenfox.js (or Litefox.js / Softfox.js if you know what you want)._
+   _Extract it → choose SwiftFox.js (or Litefox.js / Softfox.js if you know what you want)._
 
    _Rename the chosen file to exactly user.js._
 
