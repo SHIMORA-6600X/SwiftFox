@@ -22,7 +22,7 @@
   
    _Back up first: open Firefox → type about:profiles → click Open Folder next to Profile in use → copy that folder somewhere safe._
 
-   _Go to the GitHub Releases page → download ZenFox.zip (not Source code)._
+   _Go to the GitHub Releases page → download SwiftFox.zip (not Source code)._
 
    _Extract it → choose Zenfox.js (or Litefox.js / Softfox.js if you know what you want)._
 
